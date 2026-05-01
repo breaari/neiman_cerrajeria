@@ -1,0 +1,15 @@
+{
+    "input_email": "demo@example.com",
+    "input_password": "123456",
+    "db_user": {
+        "id": 1,
+        "0": 1,
+        "email": "demo@example.com",
+        "1": "demo@example.com",
+        "name": "Usuario Demo",
+        "2": "Usuario Demo",
+        "password": "$2y$10$BuDffIiio2vAfZn2i5G4IekcbOGSRdjm7ll4Hg0MNkVE8OQPSsega",
+        "3": "$2y$10$BuDffIiio2vAfZn2i5G4IekcbOGSRdjm7ll4Hg0MNkVE8OQPSsega"
+    },
+    "password_verify": true
+}
